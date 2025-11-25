@@ -1,0 +1,84 @@
+:root {
+    --background-color: #f3f3f3;
+    --container-bg-color: white;
+    --text-color: #222;
+    --card-bg-color: #fafafa;
+    --button-bg-color: #1976d2;
+    --button-hover-bg-color: #125aa3;
+    --delete-button-bg-color: #d32f2f;
+    --delete-button-hover-bg-color: #9a0007;
+    --shadow-color: #ccc;
+}
+
+body.dark-theme {
+    --background-color: #121212;
+    --container-bg-color: #1e1e1e;
+    --text-color: #e0e0e0;
+    --card-bg-color: #2a2a2a;
+    --button-bg-color: #2962ff;
+    --button-hover-bg-color: #0039cb;
+    --delete-button-bg-color: #c62828;
+    --delete-button-hover-bg-color: #8e0000;
+    --shadow-color: #000;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: var(--container-bg-color);
+    box-shadow: 0 0 10px var(--shadow-color);
+    margin-top: 40px;
+    border-radius: 8px;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    color: var(--text-color);
+    background: var(--container-bg-color);
+}
+
+button {
+    background-color: var(--button-bg-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--button-hover-bg-color);
+}
+
+.card {
+    padding: 10px;
+    margin-top: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: var(--card-bg-color);
+}
+
+.card h3 {
+    margin: 0;
+}
+
+.card button {
+    background-color: var(--delete-button-bg-color);
+    margin-top: 8px;
+}
+
+.card button:hover {
+    background-color: var(--delete-button-hover-bg-color);
+}
